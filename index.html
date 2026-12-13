@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Sebastian Schrödter — automotive test manager focused on ADAS, autonomous braking, vehicle validation and safety-critical systems.">
+  <title>Sebastian Schrödter — Automotive & Autonomous Driving</title>
+  <style>
+    :root{--bg:#0b1118;--panel:#111c27;--panel2:#152331;--text:#edf3f8;--muted:#a5b4c3;--line:#263747;--accent:#8de0c0;--accent2:#8bbcff;--max:1080px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(11,17,24,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:750;letter-spacing:.04em;font-size:.92rem}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.9rem}
+    .hero{padding:104px 0 84px;display:grid;grid-template-columns:1.5fr .8fr;gap:64px;align-items:center}
+    .eyebrow{color:var(--accent);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+    h1{font-size:clamp(2.8rem,6vw,5.3rem);line-height:1.02;letter-spacing:-.055em;margin:20px 0 24px;max-width:760px}
+    .lead{font-size:1.15rem;line-height:1.8;color:var(--muted);max-width:690px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 17px;border-radius:8px;border:1px solid var(--line);font-weight:650;font-size:.92rem}.btn.primary{background:var(--accent);color:#07150f;border-color:var(--accent)}.btn:hover{transform:translateY(-1px)}
+    .profile{background:linear-gradient(145deg,#172635,#101923);border:1px solid var(--line);border-radius:18px;padding:25px}.profile .initials{font-size:3.2rem;font-weight:800;letter-spacing:-.08em;color:var(--accent)}.profile p{margin:5px 0;color:var(--muted);font-size:.92rem}.profile strong{color:var(--text)}
+    section{padding:76px 0;border-top:1px solid var(--line)}.section-head{display:flex;align-items:baseline;gap:16px;margin-bottom:30px}.section-no{color:var(--accent);font-size:.8rem;font-weight:700;letter-spacing:.12em}h2{font-size:2rem;letter-spacing:-.035em;margin:0}h3{margin:0 0 8px;font-size:1.13rem}.muted{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px}.about-grid p{margin-top:0;color:var(--muted)}
+    .facts{display:grid;gap:12px}.fact{padding:15px 17px;background:var(--panel);border:1px solid var(--line);border-radius:10px}.fact small{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-size:.7rem}.fact strong{display:block;margin-top:4px}
+    .chips{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:8px 12px;border:1px solid var(--line);border-radius:7px;background:var(--panel);font-size:.9rem;color:#dce7ef}
+    .timeline{display:grid;grid-template-columns:180px 1fr;gap:28px}.date{color:var(--accent);font-size:.88rem;font-weight:650}.role{padding-bottom:26px;border-bottom:1px solid var(--line)}.role p{color:var(--muted);margin:10px 0}.role ul{color:var(--muted);padding-left:19px;margin:12px 0}.role li{margin:6px 0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{padding:21px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.card .tag{color:var(--accent);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}.card p{color:var(--muted);font-size:.92rem;margin-bottom:0}
+    .note{border-left:2px solid var(--accent);padding:4px 0 4px 17px;color:var(--muted);margin-top:22px}
+    footer{padding:35px 0 50px;color:var(--muted);font-size:.88rem;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:72px 0 60px;gap:30px}.profile{max-width:420px}.about-grid,.cards{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;gap:6px}.navlinks{gap:12px;font-size:.8rem}.navlinks a:nth-child(2){display:none}.wrap{width:min(var(--max),calc(100% - 30px))}section{padding:58px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav aria-label="Main navigation">
+  <a class="brand" href="#top">SEBASTIAN SCHRÖDTER</a>
+  <div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main id="top" class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Automotive · ADAS · Autonomous Driving</div>
+      <h1>Engineering safer movement through better validation.</h1>
+      <p class="lead">I’m Sebastian, an automotive Test Manager at Volkswagen. My work focuses on safety-critical ADAS functions, including autonomous braking and deceleration, and on validating complex vehicle systems across simulation, test benches and real vehicles.</p>
+      <div class="actions"><a class="btn primary" href="#experience">Explore experience <span aria-hidden="true">↘</span></a><a class="btn" href="https://github.com/Sebschro" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+    </div>
+    <aside class="profile">
+      <div class="initials">SS.</div>
+      <h3>Automotive Test Manager</h3>
+      <p>Volkswagen · Germany</p>
+      <p><strong>Focus</strong><br>Autonomous braking · ADAS validation · Vehicle systems</p>
+      <p><strong>Career direction</strong><br>Automotive software · Simulation · C++ · Python</p>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="section-head"><span class="section-no">01 /</span><h2>About</h2></div>
+    <div class="about-grid">
+      <div>
+        <p>I work at the intersection of automotive engineering, system validation and functional safety. Since joining Volkswagen in 2019, I have built experience in coordinating engineering teams and defining validation strategies for advanced vehicle functions.</p>
+        <p>My current responsibilities include testing autonomous braking and deceleration functions. I work across MIL, SIL, HIL and vehicle testing, using test results, logs and communication signals to understand system behaviour and support technical problem solving.</p>
+        <p>Alongside my automotive role, I am developing practical programming skills in Python and C++ to deepen my understanding of software-driven vehicle systems and engineering tools.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><small>Industry experience</small><strong>Volkswagen · 2019–Present</strong></div>
+        <div class="fact"><small>Engineering domain</small><strong>ADAS & autonomous driving</strong></div>
+        <div class="fact"><small>Validation environments</small><strong>MIL · SIL · HIL · Vehicle</strong></div>
+        <div class="fact"><small>Based in</small><strong>Germany · Open to Warsaw</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-head"><span class="section-no">02 /</span><h2>Experience</h2></div>
+    <div class="timeline">
+      <div class="date">2019 — Present</div>
+      <div class="role">
+        <h3>Test Manager — Automotive Systems / Autonomous Driving</h3>
+        <div class="muted">Volkswagen · Germany</div>
+        <p>Managing engineering test activities for advanced automotive functions, with a focus on autonomous braking and autonomous deceleration.</p>
+        <ul>
+          <li>Lead team activities related to verification and validation of safety-critical automotive functions.</li>
+          <li>Define and coordinate test strategies across MIL, SIL, HIL and vehicle-level testing.</li>
+          <li>Coordinate validation activities across development and integration environments.</li>
+          <li>Analyse vehicle logs, test results, communication signals and system behaviour to identify failures and inconsistencies.</li>
+          <li>Work with CAN, LIN and Automotive Ethernet communication technologies.</li>
+          <li>Support system-level verification in the context of automotive functional safety and ISO 26262.</li>
+          <li>Coordinate technical investigations and communicate validation outcomes to engineering stakeholders.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head"><span class="section-no">03 /</span><h2>Technical skills</h2></div>
+    <h3>Automotive & validation</h3>
+    <div class="chips" style="margin:14px 0 27px"><span class="chip">ADAS</span><span class="chip">Autonomous Braking</span><span class="chip">Autonomous Deceleration</span><span class="chip">MIL / SIL / HIL</span><span class="chip">Vehicle Testing</span><span class="chip">System Validation</span><span class="chip">ISO 26262</span><span class="chip">CAN / CAN FD</span><span class="chip">LIN</span><span class="chip">Automotive Ethernet</span><span class="chip">Log & Signal Analysis</span></div>
+    <h3>Programming & tools</h3>
+    <div class="chips" style="margin:14px 0 27px"><span class="chip">C++ — code reading & analysis</span><span class="chip">Python — fundamentals</span><span class="chip">Visual Studio Code</span><span class="chip">GitHub</span></div>
+    <h3>Leadership</h3>
+    <div class="chips" style="margin-top:14px"><span class="chip">Test Strategy</span><span class="chip">Engineering Team Leadership</span><span class="chip">Cross-functional Collaboration</span><span class="chip">Root Cause Analysis</span></div>
+    <p class="note">Programming skills are actively developing. C++ is currently used mainly for code reading and analysis; Python learning is focused on practical scripting and data processing.</p>
+  </section>
+
+  <section id="projects">
+    <div class="section-head"><span class="section-no">04 /</span><h2>Engineering interests</h2></div>
+    <div class="cards">
+      <article class="card"><div class="tag">Python · Data analysis</div><h3 style="margin-top:10px">CAN Log Analysis</h3><p>Exploring tools to parse automotive bus logs, inspect signal behaviour and visualise test data. A learning project in development.</p></article>
+      <article class="card"><div class="tag">C++ · Simulation</div><h3 style="margin-top:10px">Braking System Models</h3><p>Building programming foundations through simplified models of vehicle speed, deceleration and braking distance. Planned learning project.</p></article>
+      <article class="card"><div class="tag">Python · Test automation</div><h3 style="margin-top:10px">Validation Workflows</h3><p>Learning to structure repeatable test scenarios, evaluate expected versus actual results and generate clear reports. Planned learning project.</p></article>
+    </div>
+    <p class="note">These are learning directions, not claims of completed production software. Project repositories and implementation details will be added as the work progresses.</p>
+  </section>
+
+  <section id="contact">
+    <div class="section-head"><span class="section-no">05 /</span><h2>Contact</h2></div>
+    <p class="lead">Interested in automotive software, autonomous driving, system validation and engineering collaboration.</p>
+    <div class="actions"><a class="btn primary" href="https://github.com/Sebschro" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
+  </section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Sebastian Schrödter</span><span>Built for engineering, learning and the road ahead.</span></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
