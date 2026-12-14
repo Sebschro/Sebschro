@@ -15,7 +15,7 @@ header{height:64px;background:#fff;border-bottom:1px solid var(--line);position:
 nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;color:var(--navy);font-size:.92rem}.navlinks{display:flex;gap:27px}.navlinks a{font-size:.76rem;color:#596572;font-weight:600}
 main{padding:38px 0 70px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:7px;box-shadow:0 3px 14px rgba(32,48,62,.035);margin-bottom:22px}
 .hero{padding:38px 42px;display:grid;grid-template-columns:175px 1fr;gap:34px;align-items:center}
-.avatar{width:150px;height:150px;border-radius:50%;background:linear-gradient(145deg,#dceaf5,#edf2f6);border:7px solid #f5f8fa;display:grid;place-items:center;color:#47718e;font-size:2.5rem;font-weight:800;letter-spacing:-.08em}
+.motif{width:160px;height:160px;border-radius:8px;background:linear-gradient(145deg,#edf4f8,#f8fafb);border:1px solid #e1eaf0;display:grid;place-items:center;position:relative;overflow:hidden}.motif:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(40,121,185,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(40,121,185,.07) 1px,transparent 1px);background-size:20px 20px}.motif svg{position:relative;width:138px;height:138px}
 .eyebrow,.mono,.section-kicker,.date,.fact-label,.skill-name,.project-type{font-family:"Roboto Mono",monospace}
 .eyebrow{font-size:.68rem;color:var(--blue);text-transform:uppercase;letter-spacing:.1em}
 h1{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.06em;line-height:1.12;margin:7px 0 2px;color:var(--navy)}
@@ -42,7 +42,20 @@ footer{padding:4px 0 30px;text-align:center;color:#9aa3ab;font: .62rem "Roboto M
 <main id="home" class="wrap">
 <section class="panel">
 <div class="hero">
-<div class="avatar" aria-label="Sebastian Schrödter initials">SS</div>
+<div class="motif" role="img" aria-label="Minimal technical illustration of a vehicle and its braking trajectory">
+<svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<path d="M18 118H142M28 34V126M132 34V126" stroke="#b8cad7" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M80 18V142" stroke="#8bb0ca" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M50 127C54 108 57 94 64 79C69 68 75 58 80 46" stroke="#2879b9" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M110 127C106 108 103 94 96 79C91 68 85 58 80 46" stroke="#2879b9" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M64 80L80 46L96 80" stroke="#2879b9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="65" y="82" width="30" height="48" rx="9" fill="#d9e8f2" stroke="#426f91" stroke-width="1.6"/>
+<path d="M69 94H91M69 116H91" stroke="#426f91" stroke-width="1.4"/>
+<path d="M70 87L74 82H86L90 87" stroke="#426f91" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M70 125L74 130H86L90 125" stroke="#426f91" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="80" cy="46" r="4" fill="#2879b9"/><circle cx="80" cy="46" r="9" stroke="#8bb0ca" stroke-width="1.2"/>
+<path d="M34 140H126" stroke="#b8cad7" stroke-width="1.2"/><path d="M34 136V144M126 136V144" stroke="#b8cad7" stroke-width="1.2"/>
+</svg></div>
 <div><div class="eyebrow">Automotive · ADAS · System Validation</div><h1>Sebastian Schrödter</h1><div class="role">Automotive Test Manager @ Volkswagen</div>
 <p>I lead verification and validation activities for advanced vehicle functions, currently focused on autonomous braking and deceleration. My work combines test strategy, simulation, vehicle testing, data analysis and cross-functional engineering.</p>
 <div class="hero-actions"><a href="https://www.linkedin.com/in/sebastian-schr%C3%B6dter-b5aa91127/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/Sebschro" target="_blank" rel="noreferrer">GitHub ↗</a><a href="#contact">Get in touch ↓</a></div></div>
@@ -71,14 +84,14 @@ footer{padding:4px 0 30px;text-align:center;color:#9aa3ab;font: .62rem "Roboto M
 <div class="skill-block"><h3>Programming & tools</h3><div class="chips"><span class="chip">C++ · Code reading & analysis</span><span class="chip">Python · Fundamentals</span><span class="chip">Visual Studio Code</span><span class="chip">GitHub</span></div></div>
 <div class="skill-block"><h3>Professional skills</h3><div class="chips"><span class="chip">Test Strategy</span><span class="chip">Team Leadership</span><span class="chip">Cross-functional Collaboration</span><span class="chip">Issue Analysis</span><span class="chip">Functional Safety</span></div></div>
 </div>
-<p class="skill-note">My professional experience is focused on testing and system validation. I use C++ mainly for code reading and analysis and am building practical Python skills for scripting, data analysis and test automation.</p>
+<p class="skill-note">My professional experience is focused on testing and system validation. I use C++ mainly for code reading and analysis and am developing practical Python skills for scripting, data analysis and test automation.</p>
 </section>
 <section class="panel content" id="projects">
-<h2 class="section-title">Projects & development <span class="section-kicker">PORTFOLIO</span></h2>
+<h2 class="section-title">Technical projects <span class="section-kicker">PORTFOLIO</span></h2>
 <div class="project-grid">
-<article class="project"><div class="project-type">PYTHON · LEARNING</div><h3>CAN Log Analysis</h3><p>Learning to parse automotive bus logs, inspect signal behaviour and visualise test data with Python.</p><div class="status">In development</div></article>
-<article class="project"><div class="project-type">C++ · LEARNING</div><h3>Braking System Models</h3><p>Practising programming fundamentals through simplified models of vehicle speed, deceleration and braking distance.</p><div class="status">Planned</div></article>
-<article class="project"><div class="project-type">TEST AUTOMATION · LEARNING</div><h3>Validation Workflows</h3><p>Exploring repeatable test scenarios, automated expected-versus-actual checks and result reporting.</p><div class="status">Planned</div></article>
+<article class="project"><div class="project-type">PYTHON</div><h3>CAN Log Analysis</h3><p>A Python-based tool concept for parsing automotive bus logs, inspecting signal behaviour and visualising test data.</p><div class="status">In progress</div></article>
+<article class="project"><div class="project-type">C++</div><h3>Braking System Models</h3><p>A compact C++ model exploring vehicle speed, deceleration and braking distance.</p><div class="status">Planned</div></article>
+<article class="project"><div class="project-type">TEST AUTOMATION</div><h3>Validation Workflows</h3><p>A structured approach to repeatable test scenarios, automated expected-versus-actual checks and result reporting.</p><div class="status">Planned</div></article>
 </div>
 </section>
 <section class="panel content" id="contact">
