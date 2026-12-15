@@ -27,7 +27,7 @@ h1{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.06em;line-height:1.12;margin:
 .section-title:before{content:"";height:21px;width:4px;background:var(--blue);border-radius:2px}.section-kicker{font-size:.62rem;color:#9aa4ad;letter-spacing:.08em;margin-left:auto;font-weight:400}
 .about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:38px}.about-copy{font-size:.87rem;color:#687480;margin:0}.about-aside{border-left:1px solid var(--line);padding-left:25px}.about-aside h3{font-size:.83rem;margin:0 0 9px;color:var(--navy)}.about-aside p{font-size:.8rem;color:var(--muted);margin:0}
 .timeline{display:grid;gap:24px}.entry{display:grid;grid-template-columns:145px 1fr;gap:25px}.date{font-size:.67rem;color:var(--blue);padding-top:4px}.entry h3{font-size:.96rem;margin:0;color:var(--navy)}.entry .sub{font-size:.78rem;color:#8a949d;margin:2px 0 9px}.entry p{font-size:.82rem;color:#687480;margin:0 0 8px}.entry ul{margin:8px 0 0;padding-left:17px;color:#687480;font-size:.8rem}.entry li{padding:2px 0}
-.skills{display:grid;grid-template-columns:1fr 1fr;gap:27px 48px}.skill-block h3{font-size:.83rem;margin:0 0 12px;color:var(--navy)}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#f1f5f8;border:1px solid #e8eef3;color:#52616e;border-radius:4px;padding:5px 9px;font-size:.7rem}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:27px 48px}.language-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 30px}.skill-block h3{font-size:.83rem;margin:0 0 12px;color:var(--navy)}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#f1f5f8;border:1px solid #e8eef3;color:#52616e;border-radius:4px;padding:5px 9px;font-size:.7rem}
 .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{border:1px solid var(--line);border-radius:5px;padding:18px 17px 17px;background:#fff}.project-type{font-size:.59rem;color:var(--blue);letter-spacing:.08em}.project h3{font-size:.91rem;margin:10px 0 6px;color:var(--navy)}.project p{font-size:.77rem;color:#77828c;margin:0}.status{font-size:.61rem;color:#8a969f;margin-top:15px;font-family:"Roboto Mono",monospace;text-transform:uppercase}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact-copy{font-size:.84rem;color:#687480;margin:0}.contact-list{display:grid;gap:10px}.contact-item{display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line);padding:0 0 8px;font-size:.78rem}.contact-item span:first-child{color:#8b959e}
 footer{padding:4px 0 30px;text-align:center;color:#9aa3ab;font: .62rem "Roboto Mono",monospace}
@@ -101,7 +101,7 @@ footer{padding:4px 0 30px;text-align:center;color:#9aa3ab;font: .62rem "Roboto M
 
 <section class="panel content" id="languages">
 <h2 class="section-title">Languages <span class="section-kicker">LANGUAGE SKILLS</span></h2>
-<div class="skills">
+<div class="skills language-grid">
 <div class="skill-block"><h3>English</h3><div class="chips"><span class="chip">Advanced proficiency</span></div></div>
 <div class="skill-block"><h3>German</h3><div class="chips"><span class="chip">Advanced proficiency</span></div></div>
 <div class="skill-block"><h3>Polish</h3><div class="chips"><span class="chip">Native or bilingual proficiency</span></div></div>
